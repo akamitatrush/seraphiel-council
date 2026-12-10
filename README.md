@@ -78,6 +78,28 @@ Guardrails
   - nada vai para produção sem aprovação humana
 ```
 
+```mermaid
+flowchart LR
+    U[Você] --> O[Orquestrador]
+    O --> C1[Conselho Dev]
+    O --> C2[Conselho Suporte]
+    O --> C3[Conselho Segurança]
+    C1 --> B[Blackboard]
+    C2 --> B
+    C3 --> B
+    B --> J[Juízes anônimos]
+    J --> S[Seraphiel sintetiza]
+    S --> H{Você aprova?}
+    H -->|Sim| D[Deploy]
+    H -->|Não| O
+    B --> P[Provedores]
+    P --> G[Gemini]
+    P --> C[Claude]
+    P --> G2[GPT]
+    P --> K[Grok]
+    P --> L[Ollama local]
+```
+
 ### Como um pedido viaja
 
 1. Você: `council build "SaaS de superendividamento"`

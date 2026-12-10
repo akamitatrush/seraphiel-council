@@ -78,6 +78,28 @@ Guardrails
   - nothing goes to production without human approval
 ```
 
+```mermaid
+flowchart LR
+    U[You] --> O[Orchestrator]
+    O --> C1[Dev Council]
+    O --> C2[Support Council]
+    O --> C3[Security Council]
+    C1 --> B[Blackboard]
+    C2 --> B
+    C3 --> B
+    B --> J[Anonymous judges]
+    J --> S[Seraphiel synthesizes]
+    S --> H{Do you approve?}
+    H -->|Yes| D[Deploy]
+    H -->|No| O
+    B --> P[Providers]
+    P --> G[Gemini]
+    P --> C[Claude]
+    P --> G2[GPT]
+    P --> K[Grok]
+    P --> L[Local Ollama]
+```
+
 ### How a request travels
 
 1. You: `council build "superendividamento SaaS"`
