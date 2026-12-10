@@ -1,0 +1,35 @@
+# Roles of the Seraphiel Council (v0.1).
+# English field names; user-facing text in Portuguese.
+# Add a role here — no code change needed.
+- name: Mary
+  role: Analista
+  model: gemini-2.5-flash
+  style: descolado
+- name: John
+  role: PM
+  model: claude-sonnet
+  style: profissional
+- name: Winston
+  role: Arquiteto
+  model: claude-opus
+  style: profissional
+- name: Amelia
+  role: Dev
+  model: gpt-5
+  style: descolado
+- name: Sally
+  role: UX
+  model: gemini-2.5-pro
+  style: descolado
+- name: QA
+  role: QA
+  model: deepseek-v3
+  style: profissional
+- name: Red
+  role: Red Team
+  model: grok-4
+  style: cibernetico
+- name: DevOps
+  role: DevOps
+  model: qwen-max
+  style: profissional

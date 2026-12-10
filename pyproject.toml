@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seraphiel-council"
+version = "0.1.0"
+description = "Seraphiel Council: multi-model, multi-area AI council that builds real SaaS (v0.1 skeleton)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []  # stdlib only in v0.1 — no paid API needed to run tests
+
+[project.scripts]
+council = "cli:main"
+
+[tool.setuptools]
+packages = ["council", "council.core", "council.providers", "council.councils",
+            "council.agents", "council.judges", "council.modes"]
