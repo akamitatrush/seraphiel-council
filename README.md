@@ -1,5 +1,16 @@
 # Seraphiel Council — README (rascunho)
 
+<p align="center">
+  <img src="assets/mascote-seraphiel-oficial.webp" alt="Mascote oficial do Seraphiel Council — leão branco com asas de anjo e armadura dourada" width="320">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="Licença MIT">
+  <img src="https://img.shields.io/badge/tests-27%20passing-brightgreen?style=flat-square" alt="27 testes passando">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v0.1.0-gold?style=flat-square" alt="Versão v0.1.0">
+</p>
+
 > **🇧🇷 Português** | [🇺🇸 English](./README.en.md)
 >
 > *Read this in English: [README.en.md](./README.en.md) — Leia em português: este arquivo.*
